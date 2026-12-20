@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "CaseStatusJSON — Local USCIS API Decoder",
+  "version": "1.0.0",
+  "description": "Zero-upload, privacy-first decoder for your signed-in my.uscis.gov case-service JSON. Strips PII, masks receipts, and copies Reddit tables locally.",
+  "permissions": ["activeTab"],
+  "host_permissions": ["https://my.uscis.gov/*"],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Decode USCIS JSON Locally",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png"
+    }
+  }
+}

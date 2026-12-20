@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CaseStatusJSON — Local Decoder</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">ZERO UPLOAD · LOCAL ONLY</div>
+        <h1>CaseStatus<span>JSON</span></h1>
+      </div>
+      <span class="badge">MV3</span>
+    </header>
+
+    <main>
+      <p class="hint">
+        Sign in to <strong>my.uscis.gov</strong> in this browser first. Requests run strictly between your browser and USCIS — zero data leaves your device.
+      </p>
+
+      <label for="receipt" class="label">Receipt Number (13 chars)</label>
+      <div class="row">
+        <input id="receipt" type="text" maxlength="16" placeholder="IOE09XXXXXXXX" autocomplete="off" spellcheck="false" />
+        <button id="fetchBtn" type="button" class="btn-primary">Fetch</button>
+      </div>
+
+      <p id="status" class="status" role="status"></p>
+
+      <section id="result" class="result hidden">
+        <div class="result-head">
+          <strong id="summaryTitle">—</strong>
+          <span id="strippedBadge" class="pill">PII stripped</span>
+        </div>
+
+        <dl class="metrics">
+          <div><dt>Filed</dt><dd id="mFiled">—</dd></div>
+          <div><dt>Updated</dt><dd id="mUpdated">—</dd></div>
+          <div><dt>Gap</dt><dd id="mGap">—</dd></div>
+          <div><dt>Action</dt><dd id="mAction">—</dd></div>
+        </dl>
+
+        <ul id="eventList" class="events"></ul>
+
+        <div class="actions">
+          <button id="copyRedditBtn" type="button" class="btn-secondary">Copy Reddit Table</button>
+          <button id="copyJsonBtn" type="button" class="btn-secondary">Copy Masked JSON</button>
+        </div>
+        <a href="https://casestatusjson.com/?ref=extension" target="_blank" rel="noopener noreferrer" class="btn-link">
+          Open CaseStatusJSON.com for Snapshot Diff &amp; PNG →
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>Not affiliated with USCIS/DHS</span>
+      <a href="https://github.com/ACs-del/casestatusjson-extension" target="_blank" rel="noopener noreferrer">Source</a>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
